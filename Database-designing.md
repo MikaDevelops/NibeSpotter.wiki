@@ -1,0 +1,17 @@
+# Main features of application
+
+## Back-end
+
+Back-end program should be able to fetch automatically data daily after 1400 CEST from Nordpool and save hourly prices into database with date information.
+
+Back-end program should provide stored data upon queries from front-end program. Back-end program gives parameters through Nibe API to installed heating system (water heater / heater unit) after it has calculated settings against the price data. An algorithm should be able to count reasonable consumptions with user set parameters for focus (comfort or consumption savings).
+
+## Front-end
+
+Front-end should provide view to data and settings.
+
+# Entity relation diagram
+
+
+# Relational schema
+
