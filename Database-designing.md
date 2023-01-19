@@ -31,6 +31,8 @@
 
 # Entity relation diagram
 
+![er_diag_v0](https://user-images.githubusercontent.com/79714420/213366731-baed41ae-58ef-4ee1-a6f2-d7c5cac218b0.png)
+Version 0
 
 # Relational schema
 
