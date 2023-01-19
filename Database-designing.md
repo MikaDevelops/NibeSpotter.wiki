@@ -10,7 +10,32 @@ History data should be stored.
 
 ## Front-end
 
-Front-end should provide view to data and settings. Settings can be changed in reasonable threshold.
+Front-end should provide view to data and settings. Settings can be changed in reasonable threshold. User must be authenticated.
+
+# Attributes
+
+## Spot price
+
+- Start time of price period
+- End time of price period
+- Price for time period
+- Currency
+
+## Weather information
+
+- Temperature
+- Wind
+- Time of observation
+- Location
+
+## Nibe
+
+- Measured room temperature
+- Measured household hot water temperature
+- Air fan speed mode
+- Household hot water mode setting
+- Measured outdoor temperature
+- Target room temperature
 
 # Entity relation diagram
 
