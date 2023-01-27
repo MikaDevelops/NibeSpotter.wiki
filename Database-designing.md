@@ -38,8 +38,10 @@
 
 # Entity relation diagram
 
-![er_diag_v0](https://user-images.githubusercontent.com/79714420/213366731-baed41ae-58ef-4ee1-a6f2-d7c5cac218b0.png)
-Version 0
+![image](https://user-images.githubusercontent.com/79714420/215047286-99277a34-ba39-4e5c-b091-ca4cc6c940ec.png)
+Version 0.1
 
 # Relational schema
 
+![image](https://user-images.githubusercontent.com/79714420/215047887-4ec7df0b-3038-44de-a632-3a419765ee02.png)
+Version 0.1
