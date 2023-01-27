@@ -3,6 +3,7 @@
 - Spot price
 - Outdoor weather
 - Nibe status
+- Location
 
 # Attributes
 
