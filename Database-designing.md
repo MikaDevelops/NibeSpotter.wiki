@@ -18,7 +18,13 @@
 - Temperature
 - Wind
 - Time of observation
-- Location
+- Location (stored in location table)
+
+## Location information
+
+- Latitude
+- Longitude
+- Name for the place
 
 ## Nibe
 
@@ -28,6 +34,7 @@
 - Household hot water mode setting
 - Measured outdoor temperature
 - Target room temperature
+- Location (stored in location table)
 
 # Entity relation diagram
 
